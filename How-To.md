@@ -30,3 +30,4 @@ Go to **Macros > All Configurations**. Therw you'll find a lot of configuration 
 
 # Adding a Fortress Stage
 
+# Adding a Cutscene
