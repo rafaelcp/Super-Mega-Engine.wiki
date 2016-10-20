@@ -35,3 +35,7 @@
 **Q**: What features are planned for the 1.0 version?
 
 **A**: You can find them [here](https://github.com/rafaelcp/Open-Mega-Engine/milestone/1).
+
+**Q**: I want to contribute!
+
+**A**: Read the [Guidelines for Contribution](Guidelines-for-Contribution). You may also add help sections to this wiki, teaching how to use the engine.
