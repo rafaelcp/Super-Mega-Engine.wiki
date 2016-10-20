@@ -7,3 +7,4 @@
 - If you don't work on your assignments for more than 30 days, they may get closed (unless they are bug fixes or part of a milestone).
 - All pull requests will get reviewed before merging, and modifications may be requested.
 - If your pull request gets merged and a bug is found later on, you may be assigned to fix it.
+- If you're contributing with an enemy, boss, weapon or item, check its stats [here](http://megaman.wikia.com/wiki/Main_Page) to make sure everything is ok and according to the original games. Also, check videos on Youtube to verify the correct behaviors, and play the games if necessary.
