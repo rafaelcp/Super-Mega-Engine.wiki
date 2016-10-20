@@ -24,6 +24,10 @@
 
 **A**: There is no intention to keep it updated with every code update. The demo is updated only after major code updates.
 
+**Q**: I'm trying to make an HTML5 version of my game, but the graphics are scrambled!
+
+**A**: This seems to be a GM bug. I use to fix this by going to **Global Game Settings > HTML5**, checking and unchecking again any checkbox, an running the game again. It seems to force GM to update the HTML5 sprites texture.
+
 **Q**: What features are planned for the 1.0 version?
 
 **A**: You can find them [here](https://github.com/rafaelcp/Open-Mega-Engine/milestone/1).
