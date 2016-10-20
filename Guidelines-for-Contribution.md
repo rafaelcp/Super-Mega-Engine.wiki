@@ -5,4 +5,5 @@
 - Solve any merge conflicts.
 - If you propose a new feature, be prepared to be assigned to it, unless someone volunteers.
 - If you don't work on your assignments for more than 30 days, they may get closed (unless they are bug fixes or part of a milestone).
+- All pull requests will get reviewed before merging, and modifications may be requested.
 - If your pull request gets merged and a bug is found later on, you may be assigned to fix it.
