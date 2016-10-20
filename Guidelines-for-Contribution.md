@@ -1,8 +1,8 @@
-- Everything that can be found in MM 1-10 is welcome (mechanics, weapons, bosses, 8-bit resources, etc.)
-- Features not present in *every* game should be made optional (include a boolean variable set to false by default) (e.g., start charging while sliding, shop, initial stage, etc.)
-- Features not present in *any* game will be discussed by the contributors, but should be optional anyway
+- Everything that can be found in MM 1-10 is welcome (mechanics, weapons, bosses, 8-bit resources, etc.). Priority is given to mechanics over resources, though.
+- Features not present in *every* game should be made optional (include a boolean variable set to false by default) (e.g., start charging while sliding, shop, initial stage, etc.).
+- Features not present in *any* game will be discussed by the contributors, but should be optional anyway.
 - Original content won't be added. This is left for individual games.
-- Solve any merge conflicts
-- If you propose a new feature, be prepared to be assigned to it, unless someone volunteers
-- If you don't work on your assignments for more than 30 days, they may get closed
-- If your pull request gets merged and a bug is found later on, you may be assigned to fix it
+- Solve any merge conflicts.
+- If you propose a new feature, be prepared to be assigned to it, unless someone volunteers.
+- If you don't work on your assignments for more than 30 days, they may get closed.
+- If your pull request gets merged and a bug is found later on, you may be assigned to fix it.
