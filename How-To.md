@@ -13,3 +13,20 @@ Go to **Macros > All Configurations**. Therw you'll find a lot of configuration 
 * **cfgMaxHealth** (**28**/any integer): Sets the maximum health.
 * **cfgMaxAmmo** (**28**/any integer): Sets the maximum ammo.
 * **cfgDebug**  (true/**false**): Enables/disables debug mode. When enabled, shows objects bounding boxes, velocity vectors and health points.
+
+# Adding a new enemy
+
+# Adding a new Weapon
+
+# Adding a new Robot Master
+
+# Adding a non-RM boss
+
+# Adding a new level
+
+# Adding a new pickup item
+
+# Adding a new equipment item
+
+# Adding a fortress stage
+
