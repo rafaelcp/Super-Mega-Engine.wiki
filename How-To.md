@@ -1,4 +1,4 @@
-# Enabling / Disabling Features
+# Enable / Disable Features
 
 Go to **Macros > All Configurations**. Therw you'll find a lot of configuration variables (the ones that start with 'cfg'). Below, there is a detailed list. Between parentheses, there are the possible values, with the default value in bold.
 
@@ -14,20 +14,20 @@ Go to **Macros > All Configurations**. Therw you'll find a lot of configuration 
 * **cfgMaxAmmo** (**28**/any integer): Sets the maximum ammo.
 * **cfgDebug**  (true/**false**): Enables/disables debug mode. When enabled, shows objects bounding boxes, velocity vectors and health points.
 
-# Adding a New Enemy
+# Add a New Enemy
 
-# Adding a New Weapon
+# Add a New Weapon
 
-# Adding a New Robot Master
+# Add a New Robot Master
 
-# Adding a Non-RM Boss
+# Add a Non-RM Boss
 
-# Adding a New Level
+# Add a New Level
 
-# Adding a New Pickup Item
+# Add a New Pickup Item
 
-# Adding a New Equipment Item
+# Add a New Equipment Item
 
-# Adding a Fortress Stage
+# Add a Fortress Stage
 
-# Adding a Cutscene
+# Add a Cutscene
