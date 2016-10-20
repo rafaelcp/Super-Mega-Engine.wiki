@@ -32,3 +32,5 @@ Go to **Macros > All Configurations**. Therw you'll find a lot of configuration 
 # Add a Fortress Stage
 
 # Add a Cutscene
+
+# Add an Achievement
