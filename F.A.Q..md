@@ -26,15 +26,11 @@
 
 **Q**: I have an idea or suggestion for the engine, where do I post it?
 
-**A**: Again, use the built-in GitHub [issue tracker](https://github.com/rafaelcp/Open-Mega-Engine/issues). Better yet, implement your ideas and send a [pull request](https://github.com/rafaelcp/Open-Mega-Engine/pulls).
+**A**: Read the guidelines and goals. If your request is compatible, use the built-in GitHub [issue tracker](https://github.com/rafaelcp/Open-Mega-Engine/issues). Please, verify if it is not already there, though. Or better yet, implement your ideas and send a [pull request](https://github.com/rafaelcp/Open-Mega-Engine/pulls). 
 
 **Q**: The HTML5 demo is outdated!
 
 **A**: There is no intention to keep it updated with every code update. The demo is updated only after major code updates.
-
-**Q**: I want *X* feature!
-
-**A**: Read the guidelines and goals below. If your request is compatible, add an [issue](https://github.com/rafaelcp/Open-Mega-Engine/issues). Please, verify if it is not already there, though.
 
 **Q**: What features are planned for the 1.0 version?
 
