@@ -13,6 +13,7 @@ Go to **Macros > All Configurations**. Therw you'll find a lot of configuration 
 * **cfgMaxHealth** (**28**/any integer): Sets the maximum health.
 * **cfgMaxAmmo** (**28**/any integer): Sets the maximum ammo.
 * **cfgDebug**  (true/**false**): Enables/disables debug mode. When enabled, shows objects bounding boxes, velocity vectors and health points.
+* **initialRoom** (**rmDisclaimer**/any room): Sets the first room shown in the game, defaulting to the disclaimer screen. This is useful for debugging, since you can start any level.
 
 # Add a New Enemy
 
