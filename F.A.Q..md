@@ -53,6 +53,7 @@
 - Friendly to multiple keyboard layouts (multiple keys assigned to shoot and jump)
 - No FMOD (sound library) dependency
 - More bug fixes, even in relation to the latest versions of the original project
+- Maintained by the community (more updates, more people searching for bugs, etc...)
 - Cons: GM Studio only.
 
 It is still far from perfect, but we believe to be moving in the right direction. You can always check the full list of additions [here](https://github.com/rafaelcp/Open-Mega-Engine/commits/master).
