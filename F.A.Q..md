@@ -1,9 +1,5 @@
 # Frequently Asked Questions (F.A.Q.)
 
-**Q**: Why would I use this engine over other Game Maker engines?
-
-**A**: Most engines tend to try and accomplish only what is necessary for the example level(s) and do not consider flexibility and ease of use; the Mega Engine does account for all that. Plus, this engine is fully compatible with Game Maker Studio, unlike most other engines.
-
 **Q**: What is the engine’s frame rate?
 
 **A**: The engine runs at 60 frames per second (assuming your PC can handle it, of course)
