@@ -10,7 +10,7 @@
 
 **Q**: I ran into a bug! How do I report it?
 
-**A**: Use the built-in GitHub [issue tracker](https://github.com/rafaelcp/Open-Mega-Engine/issues).
+**A**: Use the built-in GitHub [issue tracker](https://github.com/rafaelcp/Open-Mega-Engine/issues). Be sure to include enough details to reproduce the bug, and clearly state what the correct behavior should be. Also, include information about the version you're using and since when the bug is happening.
 
 **Q**: I have an idea or suggestion for the engine, where do I post it?
 
