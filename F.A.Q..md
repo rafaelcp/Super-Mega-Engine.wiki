@@ -42,6 +42,7 @@
 - Automatically adds boss names to the stage select screen
 - Adds W-Tanks, screws and a fully functional shop (optional) with some built-in items, like the energy balancer, shock guard and guard power up
 - Fortress system
+- Game saving / loading system
 - Intro stage support
 - Dialog text system
 - HTML5 support (if you have the GM exporter, you can generate a browser version of your game, like the HTML5 demo available here)
