@@ -1,4 +1,4 @@
-Welcome to the Open-Mega-Engine wiki!
+Welcome to the Super-Mega-Engine wiki!
 
 [F.A.Q.](F.A.Q.)
 
