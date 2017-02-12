@@ -52,9 +52,11 @@
 
 **A**: While the original Mega Engine provides an excellent basic structure for starting a new Mega Man game, it lacks many common functionality and its code doesn't follow good programming and software engineering practices, reducing its maintainability, readability, extensibility and ease of use. This project aims to fix those problems, at least to some extent. Here is a list of additional features in relation to the original project:
 - More flexibility in adding or changing content in the engine (code is more modular and less coupled; configurations are more accessible)
+- Event driven
 - Fortress system
 - Game saving / loading system
 - Password system
+- Weapon previews
 - Animated tiles
 - No need to create multiple color versions of weapon icons or items
 - Automatic object placement
