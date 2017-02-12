@@ -83,7 +83,7 @@ It is still far from perfect, but we believe to be moving in the right direction
 
 **Q**: GameMaker sucks...
 
-**A**: I agree.
+**A**: You're absolutely right.
 
 **Q**: Where can I discuss the project?
 
