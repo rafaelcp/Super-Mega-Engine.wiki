@@ -77,7 +77,7 @@
 - Maintained by the community (more updates, more people searching for bugs, etc...)
 - Cons: GM Studio only.
 
-ME had ~21K lines of code (including GM XML files), while SME has ~55K lines of code. In other words, there is more new code than old code in SME.
+ME had ~21K lines of code (including GM XML files), while SME has ~55K lines of code. In other words, there is more new code than old code in SME. Also, many of those 21K lines were removed due to redundancy and refactoring in general. So the percentage of new code is much higher.
 
 It is still far from perfect, but we believe to be moving in the right direction. You can always check the full list of additions [here](https://github.com/rafaelcp/Super-Mega-Engine/commits/master).
 
