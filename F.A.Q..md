@@ -77,3 +77,7 @@
 - Cons: GM Studio only.
 
 It is still far from perfect, but we believe to be moving in the right direction. You can always check the full list of additions [here](https://github.com/rafaelcp/Super-Mega-Engine/commits/master).
+
+**Q**: Where can I discuss the project?
+
+**A**: On [Facebook](https://www.facebook.com/Super-Mega-Engine-1864987877046420/) or [Discord](https://discord.gg/P2webCE).
