@@ -53,9 +53,11 @@
 **A**: While the original Mega Engine provides an excellent basic structure for starting a new Mega Man game, it lacks many common functionality and its code doesn't follow good programming and software engineering practices, reducing its maintainability, readability, extensibility and ease of use. This project aims to fix those problems, at least to some extent. Here is a list of additional features in relation to the original project:
 - More flexibility in adding or changing content in the engine (code is more modular and less coupled; configurations are more accessible)
 - Event driven
+- Multiple characters system (Proto Man built-in)
 - Fortress system
 - Game saving / loading system
 - Password system
+- Modular and event-driven weapons and projectiles system
 - Weapon previews
 - Animated tiles
 - No need to create multiple color versions of weapon icons or items
@@ -65,6 +67,7 @@
 - Support for easy implementation of two-phase bosses
 - HTML5 support (if you have the GM exporter, you can generate a browser version of your game, like the HTML5 demo available here)
 - Gamepad support (desktop only; no extensions needed)
+- Keyboard / Gamepad config (desktop only)
 - Friendly to multiple keyboard layouts (multiple keys assigned to each action)
 - No FMOD (sound library) dependency
 - More built-in example enemies
